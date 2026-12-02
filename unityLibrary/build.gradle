@@ -18,7 +18,7 @@ android {
     ndkPath "D:/unityhub/6000.0.85f2/Editor/Data/PlaybackEngines/AndroidPlayer/NDK"
     ndkVersion "27.2.12479018"
     compileSdk 36
-    buildToolsVersion "36.0.0"
+    buildToolsVersion "37.0.0"
 
     compileOptions {
         sourceCompatibility JavaVersion.VERSION_17
@@ -179,6 +179,6 @@ def execCommand(String workDir, List<String> command, Map<String, String> env = 
         error.append("Command Line:\n${command.join(' ')}\n");
         throw new GradleException(error.toString())
     }
-}
-tasks.named('buildIl2Cpp').configure { enabled = false }
+}
 
+tasks.named('buildIl2Cpp').configure { enabled = false }
